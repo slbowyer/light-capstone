@@ -16,6 +16,7 @@ import NewArchive from "./pages/NewArchive.jsx";
 import Footer from "./components/footer.jsx";
 import NewNote from "./pages/newNote.jsx";
 
+
 function App() {
   return (
     <div className="bg-indigo-900 text-white min-h-screen flex flex-col">
